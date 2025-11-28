@@ -66,7 +66,7 @@ plot(fw2);
 ```
 ---
 ## **Output:**
-<img width="610" height="460" alt="image" src="https://github.com/user-attachments/assets/cf6af47a-c435-4cc4-bd98-976fd0736745" />
+![WhatsApp Image 2025-11-28 at 7 14 38 PM](https://github.com/user-attachments/assets/d395af13-0ac1-4cea-8582-41ac0da8e6a6)
 
 ---
 
